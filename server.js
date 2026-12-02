@@ -2,7 +2,7 @@
 // VERSION is baked per commit so deploy-path proofs can assert which build
 // is live. No secrets, no host access, no privileged operations.
 const http = require("node:http");
-const VERSION = "v1";
+const VERSION = "v4";
 const PORT = Number(process.env.PORT || 3000);
 const server = http.createServer((req, res) => {
   if (req.url === "/healthz") {
