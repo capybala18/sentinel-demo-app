@@ -1,0 +1,13 @@
+{
+  "name": "sentinel-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "B10 Coolify trial demo (zero dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
